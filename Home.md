@@ -1,0 +1,1 @@
+Bienvenidos a la wiki de nuestro proyecto de software. En esta sección, encontrarás información relevante sobre las actas de nuestras reuniones y las decisiones arquitectónicas clave.
