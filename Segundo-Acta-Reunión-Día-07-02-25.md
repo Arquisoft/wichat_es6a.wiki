@@ -18,11 +18,11 @@
 |--------------------------------------|----------------------------------|----------------------------------|
 | Introduction and Goals + Constraints | Manuel Menéndez Valledor        | Adrián Dumitru                  |
 | Context and Scope + Glossary         | Alejandro Rivada Rodríguez      | Emilio Izquierdo Fernández      |
-| Solution Strategy                    | Iyan Solís Rodríguez            | Manuel Menéndez Valledor        |
+| Solution Strategy                    | Iyan Solís Rodríguez            | Emilio Izquierdo Fernández         |
 | Building Block View                   | Adrián Dumitru                   | Alejandro Rivada Rodríguez      |
 | Runtime View                          | Emilio Izquierdo Fernández      | Iyan Solís Rodríguez            |
 | Deployment View                       | Manuel Menéndez Valledor        | Adrián Dumitru                  |
 | Crosscutting Concepts                 | Alejandro Rivada Rodríguez      | Iyan Solís Rodríguez            |
 | Architectural Decisions               | Emilio Izquierdo Fernández      | Manuel Menéndez Valledor        |
 | Quality Requirements                  | Adrián Dumitru                   | Alejandro Rivada Rodríguez      |
-| Risks and Technical Debt              | Iyan Solís Rodríguez            | Emilio Izquierdo Fernández      |
+| Risks and Technical Debt              | Iyan Solís Rodríguez            | Manuel Menéndez Valledor      |
