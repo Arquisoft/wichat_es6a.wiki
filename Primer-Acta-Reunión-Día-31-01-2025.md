@@ -8,6 +8,7 @@
 
 ## Decisiones Tomadas
 - Comenzar un proyecto desde 0 en vez de utilizar uno del año pasado.
+- Uso de un flujo de trabajo basado en GitHub Flow.
 
 
 ## Trabajo para la siguiente semana
