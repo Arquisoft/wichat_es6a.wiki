@@ -23,7 +23,7 @@
 ## Trabajo de cara a la siguiente semana
 
 * Finalizar la documentación.
-* Realizar despliegue de la aplicación. 
+* Realizar despliegue de la documentación. 
 
 ## Dificultades
 
