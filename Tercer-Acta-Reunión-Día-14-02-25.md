@@ -24,6 +24,7 @@
 
 * Finalizar la documentación.
 * Realizar despliegue de la documentación. 
+* Traducción al inglés de los apartados de la documentación ya realizados. 
 
 ## Dificultades
 
