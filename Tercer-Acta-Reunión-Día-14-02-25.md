@@ -21,7 +21,7 @@
 | Risks and Technical Debt              | Iyan Solís Rodríguez            | Manuel Menéndez Valledor      |:heavy_check_mark:|
 
 ## Decisiones tomadas
-* Realización de la documentación del proyecto, como del código en inglés.
+* Traducción de la documentación del proyecto a inglés.
 
 
 ## Trabajo de cara a la siguiente semana
