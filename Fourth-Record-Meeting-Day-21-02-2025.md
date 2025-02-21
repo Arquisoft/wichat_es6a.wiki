@@ -34,6 +34,7 @@
 
 * Desarrollar la base del front-end
 * Prototipos de ventanas y navegabilidad 
+* Creacion de la base de datos inicial
 
 ## Reparto de tareas para la primera semana del primer sprint
 * Front-end
