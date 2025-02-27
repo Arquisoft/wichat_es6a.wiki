@@ -1,13 +1,13 @@
-## Lista de Participantes
+## List of Participants
 * Manuel Menéndez Valledor
 * Adrián Dumitru
 * Alejandro Rivada Rodríguez
 * Emilio Izquierdo Fernández
 * Iyan Solís Rodríguez
 
-## Trabajo realizado (Documentación)
+## Work Completed (Documentation)
 
-| **Sección**                          | **Edita**                         | **Supervisa**                     | **Completado**
+| **Sección**                          | **Edited by**                         | **Reviewed by**                     | **Completed**
 |--------------------------------------|----------------------------------|----------------------------------|-------------------------|
 | Introduction and Goals + Constraints | Manuel Menéndez Valledor        | Adrián Dumitru                  |:heavy_check_mark:|
 | Context and Scope + Glossary         | Alejandro Rivada Rodríguez      | Emilio Izquierdo Fernández      |:hourglass:|
@@ -20,16 +20,13 @@
 | Quality Requirements                  | Adrián Dumitru                   | Alejandro Rivada Rodríguez      |:hourglass:|
 | Risks and Technical Debt              | Iyan Solís Rodríguez            | Manuel Menéndez Valledor      |:heavy_check_mark:|
 
-## Decisiones tomadas
-* Traducción de la documentación del proyecto a inglés.
+## Decisions Made
+* Translation of the project documentation into English.
 
+## Work for Next Week
+* Finalize the documentation.
+* Deploy the documentation.
+* Translate completed sections of the documentation into English.
 
-## Trabajo de cara a la siguiente semana
-
-* Finalizar la documentación.
-* Realizar despliegue de la documentación. 
-* Traducción al inglés de los apartados de la documentación ya realizados. 
-
-## Dificultades
-
-Se han identificado dificultades en ciertas partes de la documentación a la hora de tomar decisiones o documentar partes del proyecto que aún no han sido realizadas.
+## Difficulties
+Difficulties have been identified in certain parts of the documentation, particularly when making decisions or documenting aspects of the project that have not yet been completed.
