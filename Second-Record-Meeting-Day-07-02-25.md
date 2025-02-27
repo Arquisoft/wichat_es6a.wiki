@@ -1,20 +1,20 @@
-## Lista de Participantes
+## List of Participants
 * Manuel Menéndez Valledor
-* Adrián Dumitru
+* Adrian Dumitru
 * Alejandro Rivada Rodríguez
 * Emilio Izquierdo Fernández
 * Iyan Solís Rodríguez
 
-## Decisiones Tomadas
-* Utilizar la plantilla proporcionada.
-* Dividirnos el trabajo de la documentación.
-* Cada punto de la documentacion sera realizado por un equipo de dos personas, haciendo uso de las pull-request.
-* Cada rama tendrá una issue
-* Juntar puntos como una sola issue (Puntos 1 y 2, y puntos 3 y 12)
+## Decisions Made
+* Use the provided template.
+* Divide the documentation work.
+* Each section of the documentation will be handled by a team of two people, using pull requests.
+* Each branch will have an issue.
+* Combine sections into a single issue (Sections 1 and 2, and sections 3 and 12).
 
-## Trabajo para la siguiente semana
+## Work for next week
 
-| **Sección**                          | **Edita**                         | **Supervisa**                     |
+| **Section**                          | **Edited by**                         | **Supervised by**                     |
 |--------------------------------------|----------------------------------|----------------------------------|
 | Introduction and Goals + Constraints | Manuel Menéndez Valledor        | Adrián Dumitru                  |
 | Context and Scope + Glossary         | Alejandro Rivada Rodríguez      | Emilio Izquierdo Fernández      |
