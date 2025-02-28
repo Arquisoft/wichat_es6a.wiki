@@ -1,5 +1,5 @@
 Bienvenidos a la wiki de nuestro proyecto de software. En esta sección, encontrarás información relevante sobre las actas de nuestras reuniones y las decisiones arquitectónicas clave.
-|     Fecha       |           Enlace al Acta.          |
+|     Fecha       |           Enlace al Acta          |
 |------------|---------------|
 | 31-01-2025 | [Acta 31/01/2025](https://github.com/Arquisoft/wichat_es6a/wiki/1.-First-Meeting-Minutes-%E2%80%90-January-31,-2025) |
 | 07-02-2025 | [Acta 07/02/2025](https://github.com/Arquisoft/wichat_es6a/wiki/2.-Second-Meeting-Minutes-%E2%80%90-February-7,-2025) |
