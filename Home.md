@@ -10,7 +10,7 @@ Welcome to the wiki of our software project. In this section, you will find rele
 | 08-03-2025 | [Acta 08/03/2025](https://github.com/Arquisoft/wichat_es6a/wiki/7.-Seventh-Meeting-Minutes-%E2%80%90-March-08,-2025) |
 | 14-03-2025 | [Acta 14/03/2025](https://github.com/Arquisoft/wichat_es6a/wiki/8.-Eighth-Meeting-Minutes-%E2%80%90-March-14,-2025) |
 
-### 🔧 Recommended technologies for working with the project. These technologies will assist the developer in various areas of the project.
+### 🔧 Recommended technologies for working with the project. 
 
 |     Technology|           Link to the entry          |
 |----------------------|---------------|
