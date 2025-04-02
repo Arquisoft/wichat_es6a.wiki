@@ -1,5 +1,5 @@
-Bienvenidos a la wiki de nuestro proyecto de software. En esta sección, encontrarás información relevante sobre las actas de nuestras reuniones y las decisiones arquitectónicas clave.
-|     Fecha       |           Enlace al Acta          |
+Welcome to the wiki of our software project. In this section, you will find relevant information about the minutes of our meetings and key architectural decisions.
+|     Date|           Link to minutes          |
 |----------------------|---------------|
 | 31-01-2025 | [Acta 31/01/2025](https://github.com/Arquisoft/wichat_es6a/wiki/1.-First-Meeting-Minutes-%E2%80%90-January-31,-2025) |
 | 07-02-2025 | [Acta 07/02/2025](https://github.com/Arquisoft/wichat_es6a/wiki/2.-Second-Meeting-Minutes-%E2%80%90-February-7,-2025) |
@@ -9,4 +9,12 @@ Bienvenidos a la wiki de nuestro proyecto de software. En esta sección, encontr
 | 07-03-2025 | [Acta 07/03/2025](https://github.com/Arquisoft/wichat_es6a/wiki/6.-Sixt-Meeting-Minutes-%E2%80%90-March-7,-2025) |
 | 08-03-2025 | [Acta 08/03/2025](https://github.com/Arquisoft/wichat_es6a/wiki/7.-Seventh-Meeting-Minutes-%E2%80%90-March-08,-2025) |
 | 14-03-2025 | [Acta 14/03/2025](https://github.com/Arquisoft/wichat_es6a/wiki/8.-Eighth-Meeting-Minutes-%E2%80%90-March-14,-2025) |
+
+### 🔧 Recommended technologies for working with the project. These technologies will assist the developer in various areas of the project.
+
+|     Technology|           Link to the entry          |
+|----------------------|---------------|
+| MongoDB Compass | [Go to entry](https://github.com/Arquisoft/wichat_es6a/wiki/Appendix-1.-Recommended-Technologies-%E2%80%90-MongoDB-Compass) |
+
+
 
