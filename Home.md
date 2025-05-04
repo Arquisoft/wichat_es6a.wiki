@@ -22,5 +22,20 @@ Welcome to the wiki of our software project. In this section, you will find rele
 |----------------------|---------------|
 | MongoDB Compass | [Go to entry](https://github.com/Arquisoft/wichat_es6a/wiki/Appendix-1.-Recommended-Technologies-%E2%80%90-MongoDB-Compass) |
 
+### Technology decisions
+
+| Technology | Link to Decision |
+|------------|------------------|
+| JavaScript | [JavaScript](https://github.com/Arquisoft/wichat_es6a/wiki/Technology-Decisions-%E2%80%90-Javascript) |
+| Node.js | [Node.js](https://github.com/Arquisoft/wichat_es6a/wiki/Technology-Decisions-%E2%80%90-Node.js) |
+| React | [React](https://github.com/Arquisoft/wichat_es6a/wiki/Technology-Decisions-%E2%80%90-React) |
+| MongoDB | [MongoDB](https://github.com/Arquisoft/wichat_es6a/wiki/Technology-Decisions-%E2%80%90-MongoDB) |
+| Docker | [Docker](https://github.com/Arquisoft/wichat_es6a/wiki/Technology-Decisions-%E2%80%90-Docker) |
+| Grafana and Prometheus | [Grafana and Prometheus](https://github.com/Arquisoft/wichat_es6a/wiki/Technology-Decisions-%E2%80%90-Grafana-and-Prometheus) |
+| Gemini | [Gemini](https://github.com/Arquisoft/wichat_es6a/wiki/Technology-Decisions-%E2%80%90-Gemini) |
+| Wikidata | [Wikidata](https://github.com/Arquisoft/wichat_es6a/wiki/Technology-Decisions-%E2%80%90-Wikidata) |
+| GitHub Actions | [GitHub Actions](https://github.com/Arquisoft/wichat_es6a/wiki/Technology-Decisions-%E2%80%90-GitHub-Actions) |
+| SonarQube | [SonarQube](https://github.com/Arquisoft/wichat_es6a/wiki/Technology-Decisions-%E2%80%90-SonarQube) |
+
 
 
